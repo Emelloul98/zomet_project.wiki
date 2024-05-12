@@ -2,7 +2,7 @@
 
 **Name:** Add clock to list.
 
-**Brief Description:** This use case describes the process of adding a clock to the user connected clocks list.
+**Brief Description:** This use case describes the process of adding a clock to the user-connected clocks list.
 
 **Primary actors:**
 - User.
@@ -16,7 +16,7 @@
 
 **Basic Flow:**
 1. The user selects a clock from the displayed list.
-2. User enters a validation key associated with the clock to verify its authenticity.
+2. The user enters a validation key associated with the clock to verify its authenticity.
 3. The system adds the selected clock to the list that is related to the user in the server DB.
 4. The application confirms the successful addition of the clock.
 5. The application retrieves the connected clock list of the user from the server DB.
@@ -129,10 +129,10 @@
 2. System verifies the selected clock's availability and connectivity.
 3. System displays the selected clock's details and options for manipulation.
 4. On the screen that will appear, the user will have the option to delete the clock from the list.
-5. User gains access to manipulate the clock based on the displayed options and details.
+5. The user gains access to manipulate the clock based on the displayed options and details.
 
 **Alternative flow:**
-1. User enters the name or identifier of the clock into a search bar provided by the system.
+1. The user enters the name or identifier of the clock into a search bar provided by the system.
 
 **Exception Flows:**
 1. A communication error with the selected clock.
@@ -141,4 +141,34 @@
 1. The system successfully verifies the selected clock's availability and connectivity to ensure it can be manipulated.
 2. The manipulation page of the clock, displaying its details and options for further manipulation, remains displayed for the user's convenience after completing the interaction.
 3. If the user chooses to delete the clock from the list during the interaction, the clock is removed from their private list of connected clocks upon confirmation.
+
+# Circuit breaker selection
+
+**Name:** Circuit breaker selection
+
+**Brief Description:** The user chooses which circuit breaker he wants to select from the current clock, each clock has two circuit breakers.
+
+**Actors:**
+1. User.
+
+**Preconditions:**
+1. The user must log in to the system.
+2. Access the list of clocks.
+3. Choose a clock from the list.
+
+**Basic Flow:**
+1. Users input the serial number of the circuit breaker they want to use.
+2. The system searches for the matching circuit breaker in the cloud.
+3. The system loads the current table of the selected circuit breaker.
+4. Users can decide what action to take with the loaded table.
+
+**Alternative flow:**
+1. Users can choose a circuit breaker from a scroll box instead of entering a serial number.
+
+**Exception Flows:**
+1. Incorrect serial number entered.
+2. Poor Internet connection can result in an unsuccessful load from the cloud.
+
+**Post Conditions:**
+1. The table of the chosen circuit breaker is displayed on the screen.
 
