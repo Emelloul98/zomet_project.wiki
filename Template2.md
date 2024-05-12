@@ -1,4 +1,4 @@
-**Name:** Show connected clocks list
+# Show connected clocks list
 
 **Brief Description:** This use case describes the process of displaying the user's private list of connected clocks in the system.
 
