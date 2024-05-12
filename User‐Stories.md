@@ -1,5 +1,3 @@
-### User Stories
-
 1. **Connection Establishment:**
    - As a user, I want the application to establish a basic framework for connecting my device to a designated clock.
    - As a user, I want reliable data transmission protocols implemented to ensure seamless communication between my device and the clock.
