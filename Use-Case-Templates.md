@@ -102,44 +102,9 @@
 
 **Post Conditions:**
 1. The clock's name and/or password are updated in the clock control system.
-2. User can connect to the clock using the new password.
+2. The user can connect to the clock using the new password.
 3. The new clock is updated in the cloud server's list of clocks.
 
-# Use Case Template
-
-**Name:** Choose clock
-
-**Brief Description:** This use case describes the process of selecting a clock from the user's private clocks list that is displayed on the screen to perform actions such as setting schedules, adjusting settings, or viewing details.
-
-**Primary actors:**
-- User.
-
-**Secondary actors:**
-- Cloud server.
-
-**Preconditions:**
-1. The application is installed and running on the user's device.
-2. The user is logged into the system.
-3. The user has a private list of connected clocks.
-4. The private list of connected clocks is displayed on the screen.
-
-**Basic Flow:**
-1. The user scrolls through the list to find and select a specific clock.
-2. The system verifies the selected clock's availability and connectivity.
-3. System displays the selected clock's details and options for manipulation.
-4. On the screen that will appear, the user will have the option to delete the clock from the list.
-5. The user gains access to manipulate the clock based on the displayed options and details.
-
-**Alternative flow:**
-1. The user enters the name or identifier of the clock into a search bar provided by the system.
-
-**Exception Flows:**
-1. A communication error with the selected clock.
-
-**Post Conditions:**
-1. The system successfully verifies the selected clock's availability and connectivity to ensure it can be manipulated.
-2. The manipulation page of the clock, displaying its details and options for further manipulation, remains displayed for the user's convenience after completing the interaction.
-3. If the user chooses to delete the clock from the list during the interaction, the clock is removed from their private list of connected clocks upon confirmation.
 
 # Choose clock
 
