@@ -31,3 +31,40 @@
 **Post Conditions:**
 1. The clock is included in the user's list of connected clocks in the cloud server.
 2. The user receives a confirmation message on the screen.
+
+
+# Use Case Template
+
+**Name:** Burn table into chip
+
+**Brief Description:** The user clicks on burn button and the table is delivered to chip 
+
+**Primary actors:**
+- User.
+
+**Secondary actors:**
+- Chip.
+
+**Preconditions:**
+1. Log-in is completed.
+2. A clock is selected.
+3. A circuit breaker is chosen.
+4. The current table is displayed on the screen.
+5. The table has been edited.
+
+**Basic Flow:**
+1. The user clicks the "Download" button.
+2. The system transfers the table to the chip via Bluetooth.
+3. The chip sends a confirmation message to the app.
+4. The system displays the confirmation message on the screen.
+
+**Alternative flow:**
+- None.
+
+**Exception Flows:**
+1. Bluetooth error occurs during the transfer of the table to the chip or when receiving the confirmation message from the chip.
+
+**Post Conditions:**
+1. The table is successfully burned onto the chip.
+2. The confirmation message is displayed on the screen.
+3. The clock operates according to the hours defined in the table.
