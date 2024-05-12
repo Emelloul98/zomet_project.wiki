@@ -68,3 +68,39 @@
 1. The table is successfully burned onto the chip.
 2. The confirmation message is displayed on the screen.
 3. The clock operates according to the hours defined in the table.
+
+# Change verifications
+
+**Name:** Change verifications
+
+**Brief Description:** This use case involves the user changing clock verifications in the clock control system. The user is only allowed to change the clock's name and password.
+
+**Actors:**
+1. User.
+
+**Preconditions:**
+1. Log in.
+2. Clock choose.
+3. The clock must be connected and operational.
+4. Electrical products must be configured to respond to clock verifications.
+
+**Basic Flow:**
+1. User selects the option to change verifications in the clock control system.
+2. System presents a list of existing verifications for the user to choose from.
+3. The user will change the clocks name or password. 
+4. The system validates the new name and password for correctness and security requirements.
+5. If the new name and password meet the validation criteria, the system saves the changes.
+6. Updating the cloud-based list of clocks with the recent changes.
+7. The system notifies the user that the clock's name and/or password has been successfully updated.
+
+**Alternative flow:**
+1. The user can select a default name suggested by the system. 
+
+**Exception Flows:**
+1. The clock is not connected or operational.
+2. Any validation errors with the new name or password, such as insufficient complexity or conflicts.
+
+**Post Conditions:**
+1. The clock's name and/or password are updated in the clock control system.
+2. User can connect to the clock using the new password.
+3. The new clock is updated in the cloud server's list of clocks.
