@@ -33,11 +33,11 @@
 2. The user receives a confirmation message on the screen.
 
 
-# Use Case Template
+# Burn the table into the chip
 
 **Name:** Burn table into chip
 
-**Brief Description:** The user clicks on burn button and the table is delivered to chip 
+**Brief Description:** The user clicks on the burn button and the table is delivered to the chip 
 
 **Primary actors:**
 - User.
