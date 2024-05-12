@@ -172,3 +172,39 @@
 **Post Conditions:**
 1. The table of the chosen circuit breaker is displayed on the screen.
 
+# Edit table
+
+**Name:** Edit table
+
+**Brief Description:** The user can set the clock to the hours and days when he wants to turn on the electrical device.
+
+**Primary actors:**
+- User.
+
+**Secondary actors:**
+- Device file system.
+
+**Preconditions:**
+1. Login is completed.
+2. A clock is selected.
+3. A circuit breaker is chosen.
+4. The current table is displayed on the screen.
+
+**Basic Flow:**
+1. Users can add or delete a row in the table.
+2. They select a row in the table for editing.
+3. Users choose the frequency of clock activation.
+4. They select a day.
+5. Users edit the switch-on and switch-off times.
+6. Users decide whether to save the edited table in their device's local file system.
+
+**Alternative flow:**
+1. Users can load a previously saved table instead of editing a new one.
+2. Users have the option to choose activation times from sunrise to sunset instead of specific hours.
+
+**Exception Flows:**
+1. The switch-on time is later than the switch-off time.
+2. There is a connection error to the device's file system.
+
+**Post Conditions:**
+1. All time fields in the table rows are filled.
