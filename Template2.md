@@ -3,9 +3,11 @@
 
 **Brief Description:** This use case describes the process of displaying the user's private list of connected clocks in the system.
 
-**Primary actors:** User.
+**Primary actors:**
+- User.
 
-**Secondary actors:** Cloud server.
+**Secondary actors:**
+- Cloud server.
 
 **Preconditions:**
 1. The user has logged into the application and has appropriate permissions to view their connected clocks list.
@@ -16,7 +18,7 @@
 3. The application displays the list of connected clocks to the user.
 
 **Alternative flow:**
-None
+- None
 
 **Exception Flows:**
 1. Internal cloud server error.
@@ -31,9 +33,11 @@ None
 
 **Brief Description:** This use case describes the process of searching for existing clocks in the area, like searching for Wi-Fi networks.
 
-**Primary actors:** User.
+**Primary actors:** 
+- User.
 
-**Secondary actors:** Cloud server.
+**Secondary actors:** 
+- Cloud server.
 
 **Preconditions:**
 1. The application is installed and running on the user's device.
@@ -114,17 +118,17 @@ None
 
 **Basic Flow:**
 1. **Permission Management:**
-   a. Admin user selects the option to manage permissions for clocks.
-   b. The system displays a list of available clocks and their associated permissions.
-   c. Admin user selects one or more clocks to manage permissions simultaneously.
-   d. Admin user modifies permissions for the selected clock, such as access level, user restrictions, etc.
-   e. The system updates the permissions for the selected clock.
+   - Admin user selects the option to manage permissions for clocks.
+   - The system displays a list of available clocks and their associated permissions.
+   - Admin user selects one or more clocks to manage permissions simultaneously.
+   - Admin user modifies permissions for the selected clock, such as access level, user restrictions, etc.
+   - The system updates the permissions for the selected clock.
 2. **Changing Parameters:**
-   a. Admin user selects the option to change parameters for a clock.
-   b. The system presents a list of configurable parameters for the selected clock, such as time settings, operational modes, etc.
-   c. Admin user modifies the desired parameters.
-   d. The system validates the changes and updates the parameters for the clock.
-   e. The system confirms the successful parameter change.
+   - Admin user selects the option to change parameters for a clock.
+   - The system presents a list of configurable parameters for the selected clock, such as time settings, operational modes, etc.
+   - Admin user modifies the desired parameters.
+   - The system validates the changes and updates the parameters for the clock.
+   - The system confirms the successful parameter change.
 
 **Alternative flow:**
 1. Admin user can select the "Select All" option instead of choosing individual clocks.
@@ -205,7 +209,7 @@ None
 4. The system loads the selected table onto the screen for editing or viewing.
 
 **Alternative flow:**
-None
+- None
 
 **Exception Flows:**
 1. System error during the load operation.
