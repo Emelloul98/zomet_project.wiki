@@ -3,9 +3,6 @@
 Here's the revised project plan with the "Planned Tasks" section included and formatted according to your preferences:
 
 ---
-
-### Planned Tasks
-
 #### Design
 - Plan the project's structure, including Use-Case diagrams and Critical Path analysis.
 
