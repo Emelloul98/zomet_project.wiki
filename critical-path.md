@@ -26,7 +26,7 @@ Here's the revised project plan with the "Planned Tasks" section included and fo
 - Integrate functionality for accessing and manipulating the device's local file system.
 - Enable data loading and saving in formats compatible with the clock.
 
-#### UI Design
+#### Integration UI 
 - Craft the visual interface of the application to ensure user-friendly interaction.
 - Design intuitive layouts and navigation flows for ease of use.
 
