@@ -1,0 +1,1 @@
+The Smart Outlet Controller represents the future of home automation, combining advanced technology with user-friendly design to create a truly innovative product. Join us in creating a revolution in the way we communicate with our household electrical appliances and all within the framework of Halacha in order to move forward with progress.
